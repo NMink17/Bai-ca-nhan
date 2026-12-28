@@ -19,7 +19,7 @@
 ## Cấu trúc thư mục
 
 ```text
-IOT/
+smarthome/
 ├── main.py                      # Điểm khởi chạy ứng dụng (High-DPI)
 ├── app.py                       # Cửa sổ chính MainWindow + Top Header Bar + QStackedWidget
 ├── widgets.py                   # ToggleSwitch, DeviceIcon, DeviceCard, MetricCard, MplCanvas
